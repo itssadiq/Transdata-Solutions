@@ -154,6 +154,12 @@ const MobileMenu = ({ isOpen, onClose, solutionsData }) => {
           <NavLink to="/about" className={mobileLinkClass} onClick={onClose}>
             About Us
           </NavLink>
+          <span
+            className={`${mobileLinkClass({ isActive: false })} cursor-pointer`}
+            onClick={onClose}
+          >
+            Privacy Policy
+          </span>
           <NavLink to="/contact" className={mobileLinkClass} onClick={onClose}>
             Contact Us
           </NavLink>
