@@ -30,21 +30,10 @@ jobs:
       - name: Build React website
         run: npm run build
 
-      - name: Resolve and verify hosting server
-        run: |
-          echo "151.106.103.45 cp184.hosting24.com" | sudo tee -a /etc/hosts
-          getent hosts cp184.hosting24.com
-          timeout 30 openssl s_client \
-            -connect cp184.hosting24.com:21 \
-            -starttls ftp \
-            -servername cp184.hosting24.com \
-            -verify_hostname cp184.hosting24.com \
-            -verify_return_error < /dev/null
-
       - name: Deploy to cPanel
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-          server: cp184.hosting24.com
+          server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
