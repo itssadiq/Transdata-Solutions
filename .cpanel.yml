@@ -2,4 +2,4 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/transdat/public_html/
-    - npm ci --include=dev && npm run build && /bin/cp -R dist/. "$DEPLOYPATH"
+    - /bin/cp -R dist/. "$DEPLOYPATH"
