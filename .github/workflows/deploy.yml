@@ -41,3 +41,6 @@ jobs:
           local-dir: ./dist/
           server-dir: ./
           dangerous-clean-slate: false
+          timeout: 120000
+          log-level: verbose
+          security: strict
