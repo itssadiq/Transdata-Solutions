@@ -27,7 +27,7 @@ const Stats = () => {
 
   const statsData = [
     {
-      highlight: "14+ Years",
+      highlight: "13+ Years",
       text: "in the IT Industry",
     },
     {
