@@ -125,9 +125,9 @@ const DesktopMenu = ({ scrolled, solutionsData, linkClass }) => {
       <NavLink to="/about" className={linkClass}>
         About
       </NavLink>
-      <span className={`${linkClass({ isActive: false })} cursor-pointer`}>
+      <NavLink to="/privacy" className={linkClass}>
         Privacy Policy
-      </span>
+      </NavLink>
       <NavLink to="/contact" className={linkClass}>
         Contact
       </NavLink>

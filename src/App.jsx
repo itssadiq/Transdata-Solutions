@@ -8,6 +8,7 @@ import ServiceDetail from "./pages/ServiceDetail";
 import Solutions from "./pages/Solutions";
 import ServiceNow from "./pages/ServiceNow";
 import IndustriesPage from "./pages/IndustriesPage";
+import Privacy from "./pages/Privacy";
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
         <Route path="/services/:id" element={<ServiceDetail />} />
         <Route path="servicenow-expertise" element={<ServiceNow />} />
         <Route path="industries" element={<IndustriesPage />} />
+        <Route path="privacy" element={<Privacy />} />
       </Route>
     </Routes>
   );

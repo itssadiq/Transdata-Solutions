@@ -170,9 +170,12 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-gray-200 text-xs text-gray-500">
           <p>&copy; 2024 TransData Solutions. All Rights Reserved.</p>
           <div className="flex gap-6 mt-4 md:mt-0">
-            <a href="#" className="hover:text-black transition-colors">
+            <Link
+              to="/privacy"
+              className="hover:text-black transition-colors"
+            >
               Privacy Policy
-            </a>
+            </Link>
             <span className="text-gray-300">|</span>
             <a href="#" className="hover:text-black transition-colors">
               Terms & Conditions
